@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environments
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Pipeline inputs / outputs / runtime artifacts
+input/
+output/
+output_*/
+artifacts/
+cache_ocr/
+/TEST[0-9]*/
+/TEST_*/
+/STEP[0-9]*/
+/STEP_*/
+/STRESS*/
+*_out/
+*.log
+run_state.json
+batch_summary.json
+dynamic_batch_summary.json
+
+# Large research inputs and generated reports
+*.pdf
+*.docx
+*.xlsx
+*.xls
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

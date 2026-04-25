@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "causal_agent_codex"
+version = "0.1.0"
+description = "OCR-text to minimal-edge causal extraction pipeline driven by `codex exec`"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2",
+    "jsonschema",
+]
+
+[project.scripts]
+causal-extract = "src.cli:main"
+causal-watch = "src.tools.watch_status:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

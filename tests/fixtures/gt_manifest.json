@@ -1,0 +1,62 @@
+[
+  {
+    "ocr_filename": "Association of Healthy Lifestyle Factors and Obesity-Related Diseases in Adults .md",
+    "gt_filename": "EV-2023-Rassy_HealthyLifestyle.json",
+    "evidence_id_prefix": "EV-2023-Rassy",
+    "has_gt": true
+  },
+  {
+    "ocr_filename": "Association of Sleep Duration and Variability With Body Mass Index.md",
+    "gt_filename": "EV-2020-Jaiswal_SleepDurationBMI.json",
+    "evidence_id_prefix": "EV-2020-Jaiswal",
+    "has_gt": true
+  },
+  {
+    "ocr_filename": "Clinical utility of self-reported sleep duration and insomnia symptoms in type 2.md",
+    "gt_filename": "EV-2025-Wright_SleepT2DPrediction.json",
+    "evidence_id_prefix": "EV-2025-Wright",
+    "has_gt": true
+  },
+  {
+    "ocr_filename": "Effects of 4- and 6-h Time-Restricted Feeding on Weight and Cardiometabolic Heal.md",
+    "gt_filename": "EV-2020-Cienfuegos_TRF_RCT.json",
+    "evidence_id_prefix": "EV-2020-Cienfuegos",
+    "has_gt": true
+  },
+  {
+    "ocr_filename": "Feasibility of time-restricted eating and impacts on cardiometabolic health in 2.md",
+    "gt_filename": "EV-2022-Manoogian_TRE_ShiftWorkers.json",
+    "evidence_id_prefix": "EV-2022-Manoogian",
+    "has_gt": true
+  },
+  {
+    "ocr_filename": "Genome-wide association studies and Mendelian randomization analyses for leisure.md",
+    "gt_filename": "EV-2020-Vegte_SedentaryCAD.json",
+    "evidence_id_prefix": "EV-2020-Vegte",
+    "has_gt": true
+  },
+  {
+    "ocr_filename": "Health risks and genetic architecture of objectively measured multidimensional s.md",
+    "gt_filename": "EV-2025-Zhang_MultidimensionalSleepHealth.json",
+    "evidence_id_prefix": "EV-2025-Zhang",
+    "has_gt": true
+  },
+  {
+    "ocr_filename": "Impact of circadian disruption on glucose metabolism implications for type 2 dia.md",
+    "gt_filename": null,
+    "evidence_id_prefix": null,
+    "has_gt": false
+  },
+  {
+    "ocr_filename": "Impact of sleep deprivation and high-fat feeding on insulin sensitivity and beta.md",
+    "gt_filename": "EV-2020-Brouwer_SleepDeprivationHFD_Dogs.json",
+    "evidence_id_prefix": "EV-2020-Brouwer",
+    "has_gt": true
+  },
+  {
+    "ocr_filename": "Interplay of Dinner Timing and iMTNR1Bi Type 2 Diabetes Risk Variant on Glucose .md",
+    "gt_filename": "EV-2022-Garaulet_DinnerTimingMTNR1B.json",
+    "evidence_id_prefix": "EV-2022-Garaulet",
+    "has_gt": true
+  }
+]
